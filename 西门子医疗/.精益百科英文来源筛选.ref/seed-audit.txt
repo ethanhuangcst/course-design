@@ -1,0 +1,15 @@
+Toyota Production System|https://global.toyota/en/company/vision-and-philosophy/production-system/|计入：正文||丰田官方说明。两支柱是自働化和准时化。官网不等于开放许可。
+The Machine That Changed the World|https://www.simonandschuster.com/books/Machine-that-Changed-the-World/James-P-Womack/9780892563500|不计：书目或预览||出版社页面用于核对书名、作者和版本，不用作书内数据的正文证据。
+Toyota Production System: Beyond Large-Scale Production（1988 英译版）|https://gatech.library.link/portal/CcFjl1gbPW4|不计：书目入口|https://www.routledge.com/Toyota-Production-System/Ohno/p/book/9780915299140|原始入口未取得全文；出版方用于复核 1988 英译版，不推定日文原版和英译本权利相同。
+Lean Thinking|https://catalog.lib.fit.edu/cgi-bin/koha/opac-detail.pl?biblionumber=226492|不计：书目入口|https://kresgeguides.bus.umich.edu/Lean-ValueStreams/Core-Guides|原 FIT 馆藏链接遇到访问验证，具体馆藏版本未核实。替代馆藏指南可核对著作；五原则另引独立正文，不混用 1996 初版和 2003 修订版页码。
+Learning to See|https://www.lean.org/store/book/learning-to-see/|不计：商品页和节选|https://www.lean.org/wp-content/uploads/2021/01/Learning-to-See-foreward.pdf|可核对书名和前言，不能把节选当作手册完整正文。
+Today and Tomorrow（1926）|https://catalog.hathitrust.org/Record/000967078|计入：同版英文全文|https://babel.hathitrust.org/cgi/ssd?id=mdp.39015006061512;page=ssd;view=plaintext|美国 1926 版与中国大陆权利分开判断；馆藏书目自身不计数。
+Motion Study（1911）|https://searchworks.stanford.edu/view/2120356|计入：同版英文扫描|https://archive.org/details/studymotion00gilbrich|用 1911 版正文证实动作研究；不依美国权利说明推定中国大陆公有领域。
+Inventory and Flow Time in the US Manufacturing Industry|https://doi.org/10.6028/NIST.TN.1890|计入：官方报告|https://www.nist.gov/publications/inventory-and-flow-time-us-manufacturing-industry|查第 3.2 节工厂流动时间估算；不是单条产线的直接测量。
+Recent Advances in Lean Techniques for Discrete Manufacturing Companies|https://doi.org/10.3390/machines13040280|计入：正式论文|https://www.mdpi.com/2075-1702/13/4/280|离散制造技术综述；不将作者提出的框架当作行业标准。
+Setup Time Reduction of an Automotive Parts Assembly Line|https://doi.org/10.3390/eng4030134|计入：正式论文|https://www.mdpi.com/2673-4117/4/3/134|快速换型和标准化作业共同实施；单厂结果不能归因单一工具。
+Influence of Bottleneck on Productivity of Production Processes Controlled by Different Pull Control Mechanisms|https://doi.org/10.3390/app12031395|计入：正式论文|https://www.mdpi.com/2076-3417/12/3/1395|辨认不同工况的仿真排序，不把模型排序当作通用规律。
+Heijunka|https://www.lean.org/lexicon-terms/heijunka|计入：正文|https://www.lean.org/lexicon-terms/heijunka/|可查按产量或产品组合做均衡，也能查为何保留小缓冲。
+Revisiting lean healthcare: adopting value stream mapping from manufacturing|https://doi.org/10.3389/frhs.2025.1613756|计入：正式论文|https://www.frontiersin.org/journals/health-services/articles/10.3389/frhs.2025.1613756/full|未来状态数据为估计；眼科基线时长有加总不一致。
+A Systematic Review on Lean Applications’ in Emergency Departments|https://doi.org/10.3390/healthcare9060763|计入：正式论文|https://www.mdpi.com/2227-9032/9/6/763|工具、报告指标和实施案例综述；不是因果效果量。
+Applying the Plan-Do-Study-Act (PDSA) approach to a large pragmatic study involving safety net clinics|https://doi.org/10.1186/s12913-017-2364-3|计入：正式论文|https://pmc.ncbi.nlm.nih.gov/articles/PMC5477281/|讨论改进邮寄筛查实施，不是精益整体干预有效性的研究；数据 CC0 不扩展至正文。

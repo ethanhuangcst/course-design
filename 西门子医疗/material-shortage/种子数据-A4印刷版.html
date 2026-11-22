@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>关键物料缺料预警专家 · 模拟 ERP 种子数据（A4 印刷版）</title>
+<style>
+@page { size: A4; margin: 14mm 12mm; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; color: #1a1a1a; background: #e8e8e8; }
+.sheet { width: 210mm; min-height: 297mm; margin: 8mm auto; padding: 10mm 8mm; background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.25); display: flex; flex-direction: column; }
+header h1 { font-size: 20pt; margin: 0 0 4pt; border-bottom: 2.5pt solid #1a1a1a; padding-bottom: 4pt; }
+.meta { font-size: 9pt; color: #444; margin: 0 0 10pt; }
+code { font-family: "SF Mono", Menlo, monospace; font-size: 8.5pt; background: #f2f2f2; padding: 1pt 4pt; border-radius: 2pt; }
+table { width: 100%; border-collapse: collapse; font-size: 10pt; }
+th, td { border: 0.6pt solid #666; padding: 5pt 7pt; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; font-weight: 600; white-space: nowrap; }
+tbody tr:nth-child(even) { background: #fafafa; }
+footer { margin-top: auto; padding-top: 8pt; font-size: 8pt; color: #888; border-top: 0.5pt solid #ccc; }
+@media print {
+  body { background: #fff; }
+  .sheet { width: auto; min-height: auto; margin: 0; padding: 0; box-shadow: none; page-break-after: always; }
+  .sheet:last-child { page-break-after: auto; }
+}
+.print-hint { max-width: 210mm; margin: 8mm auto; padding: 6mm 8mm; background: #fffbf0; border: 1pt solid #e0c878; font-size: 9.5pt; line-height: 1.6; }
+.print-hint strong { font-size: 11pt; }
+@media print { .print-hint { display: none; } }
+</style>
+</head>
+<body>
+<div class="print-hint">
+  <strong>打印说明</strong><br>
+  本文件含 4 页 A4，每份 JSON 一页：物料主数据 7 条、库存快照 8 条、生产工单 4 条、采购到货 5 条。
+  浏览器菜单选择「打印」，纸张 A4，纵向，边距选「默认」，勾选「背景图形」以保留表格底纹；本提示框不会被打印。
+</div>
+<section class="sheet">
+  <header>
+    <h1>物料主数据</h1>
+    <p class="meta">文件 <code>materials.json</code>　版本 1　服务端上传时间 2026-11-21T22:48:07+00:00　共 7 条记录</p>
+  </header>
+  <table>
+    <thead><tr><th>料号</th><th>物料名称</th><th>规格</th><th>单位</th><th>类别</th><th>状态</th></tr></thead>
+    <tbody><tr><td>M-1001</td><td>铝板 2mm</td><td>2000x1000x2mm</td><td>张</td><td>原材料</td><td>active</td></tr><tr><td>M-1002</td><td>不锈钢螺栓 M6x20</td><td>GB/T 819</td><td>盒</td><td>标准件</td><td>active</td></tr><tr><td>M-1003</td><td>亚克力导光板 3mm</td><td>1200x600x3mm</td><td>块</td><td>原材料</td><td>active</td></tr><tr><td>M-1004</td><td>电源适配器 24V</td><td>24V/5A</td><td>个</td><td>电气件</td><td>active</td></tr><tr><td>M-1005</td><td>控制板 PCB-A1</td><td>A1 Rev.2</td><td>块</td><td>电气件</td><td>active</td></tr><tr><td>M-1006</td><td>密封圈</td><td>硅橡胶 外径40</td><td>个</td><td>标准件</td><td>active</td></tr><tr><td>M-1007</td><td>密封圈</td><td>氟橡胶 外径55</td><td>个</td><td>标准件</td><td>active</td></tr></tbody>
+  </table>
+  <footer>关键物料缺料预警专家 · 模拟 ERP 种子数据 · A4 印刷版</footer>
+</section>
+<section class="sheet">
+  <header>
+    <h1>库存快照</h1>
+    <p class="meta">文件 <code>inventory.json</code>　版本 1　服务端上传时间 2026-11-21T22:48:21+00:00　共 8 条记录</p>
+  </header>
+  <table>
+    <thead><tr><th>料号</th><th>物料名称</th><th>仓库</th><th>数量</th><th>快照日期</th></tr></thead>
+    <tbody><tr><td>M-1001</td><td>铝板 2mm</td><td>原料仓</td><td>120</td><td>2026-11-18</td></tr><tr><td>M-1001</td><td>铝板 2mm</td><td>成品仓</td><td>12</td><td>2026-11-18</td></tr><tr><td>M-1002</td><td>不锈钢螺栓 M6x20</td><td>原料仓</td><td>45</td><td>2026-11-18</td></tr><tr><td>M-1003</td><td>深沟球轴承 6204</td><td>原料仓</td><td>80</td><td>2026-11-18</td></tr><tr><td>M-1004</td><td>铜芯电线 1.5mm²</td><td>原料仓</td><td>2600</td><td>2026-11-18</td></tr><tr><td>M-1005</td><td>控制板 PCB-A1</td><td>成品仓</td><td>36</td><td>2026-11-18</td></tr><tr><td>M-1006</td><td>密封圈</td><td>原料仓</td><td>500</td><td>2026-11-18</td></tr><tr><td>M-1007</td><td>密封圈</td><td>原料仓</td><td>180</td><td>2026-11-18</td></tr></tbody>
+  </table>
+  <footer>关键物料缺料预警专家 · 模拟 ERP 种子数据 · A4 印刷版</footer>
+</section>
+<section class="sheet">
+  <header>
+    <h1>生产工单</h1>
+    <p class="meta">文件 <code>work-orders.json</code>　版本 1　服务端上传时间 2026-11-21T22:48:28+00:00　共 4 条记录</p>
+  </header>
+  <table>
+    <thead><tr><th>工单号</th><th>料号</th><th>物料名称</th><th>数量</th><th>需求日期</th><th>状态</th></tr></thead>
+    <tbody><tr><td>WO-2026-1101</td><td>M-1005</td><td>控制板 PCB-A1</td><td>50</td><td>2026-11-28</td><td>已下达</td></tr><tr><td>WO-2026-1102</td><td>M-1001</td><td>铝板 2mm</td><td>40</td><td>2026-11-25</td><td>已下达</td></tr><tr><td>WO-2026-1103</td><td>M-1003</td><td>深沟球轴承 6204</td><td>200</td><td>2026-12-05</td><td>计划中</td></tr><tr><td>WO-2026-1104</td><td>M-1002</td><td>不锈钢螺栓 M6x20</td><td>30</td><td>2026-11-30</td><td>已完工</td></tr></tbody>
+  </table>
+  <footer>关键物料缺料预警专家 · 模拟 ERP 种子数据 · A4 印刷版</footer>
+</section>
+<section class="sheet">
+  <header>
+    <h1>采购到货</h1>
+    <p class="meta">文件 <code>inbound.json</code>　版本 2　服务端上传时间 2026-11-21T22:48:35+00:00　共 5 条记录</p>
+  </header>
+  <table>
+    <thead><tr><th>到货记录号</th><th>料号</th><th>物料名称</th><th>数量</th><th>预计到货日</th><th>确认到货日</th><th>供应商</th></tr></thead>
+    <tbody><tr><td>RC-2026-0901</td><td>M-1002</td><td>不锈钢螺栓 M6x20</td><td>60</td><td>2026-11-15</td><td>2026-11-15</td><td>华信标准件</td></tr><tr><td>RC-2026-0902</td><td>M-1004</td><td>铜芯电线 1.5mm²</td><td>1500</td><td>2026-11-17</td><td>2026-11-17</td><td>南粤电缆</td></tr><tr><td>RC-2026-0903</td><td>M-1006</td><td>密封圈</td><td>400</td><td>2026-11-18</td><td>None</td><td>宏达橡塑</td></tr><tr><td>RC-2026-0904</td><td>M-1001</td><td>铝板 2mm</td><td>80</td><td>2026-11-19</td><td>2026-11-19</td><td>金桥铝业</td></tr><tr><td>RC-2026-0905</td><td>M-1003</td><td>深沟球轴承 6204</td><td>120</td><td>2026-11-19</td><td>2026-11-20</td><td>精工传动</td></tr></tbody>
+  </table>
+  <footer>关键物料缺料预警专家 · 模拟 ERP 种子数据 · A4 印刷版</footer>
+</section>
+</body>
+</html>

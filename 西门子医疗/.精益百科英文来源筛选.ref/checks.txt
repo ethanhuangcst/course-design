@@ -1,0 +1,13 @@
+查定义|丰田生产方式的两大支柱是什么？|有正文证据|自働化负责发现异常、停下来并就地处理。准时化要求按需求的时间和数量提供需要的产品。|Toyota Production System 的 The Two Pillars of TPS
+辨术语|节拍时间、工位周期与端到端提前期是一回事吗？|有正文证据|节拍反映需求所要求的速度；工位周期是完成一次作业所需的时间；提前期是对象从约定起点到终点的总历时。跨文献先核对计时口径。|LEI Takt Time、Cycle Time；EPA Lean Government Metrics Guide 的 Time Metrics
+算指标|每天净可用 420 分钟、需求 210 件，节拍是多少？|有公式和单位|420 分钟 / 210 件 = 2 分钟/件。需求为零时不计算节拍。|LEI Takt Time 公式段
+算指标|平均在制品 120 件，平均吞吐率 30 件/小时，平均流动时间多少？|有条件计算|同一系统边界、稳定且口径一致时为 4 小时。积压快速变化或把订单吞吐与零件库存混用时，不直接用该算式。|Little’s Law as Viewed on Its 50th Anniversary，第 1 节
+算指标|可动率 90%、性能效率 95%、良品率 99%，设备综合效率多少？|有公式和单位|90% × 95% × 99% = 84.645%，约 84.6%。该指标不代表整条价值流的交货表现。|LEI Overall Equipment Effectiveness，三因子和示例
+选工具|多品种低频，不适合每个型号都备库存，怎么选拉动方式？|有条件回答|连续流可行时先检查能否直接连接；品种多、库存不宜逐款备齐时，比较顺序拉动或混合拉动。没有需求、换型和补货数据不能确定哪种最优。|LEI Pull Production 的 Sequential 与 Mixed；瓶颈论文第 2、4 节
+选工具|换型占用生产时间，怎样开始改进？|有正文证据|先按同一测量边界观察并拆分停机内、停机外活动，把能提前完成的准备移出停机窗口。用复测确认收益。|Setup Time Reduction of an Automotive Parts Assembly Line，第 2、3 节
+选工具|同一缺陷反复发生，现场应先拉安灯还是只画控制图？|有条件回答|发现异常先按现场规则停线或求援，避免缺陷往下游流转。控制图用时间序列识别变异信号，两者解决的问题不同。|Toyota Production System 的 Jidoka；美国国家标准与技术研究院统计手册
+判案例结论|医疗价值流图里的预计等待降幅，能否当成已实现的成果？|不能|该研究的未来状态来自流程重设计和估计；没有全面实施后随访。眼科基线时间还存在加总不一致。|Revisiting lean healthcare，第 4.3、5.6、6 节
+判案例结论|磁共振预约等待从 45 天到 5 天，能否证明是电子看板单独造成？|不能|研究同时做了排班、分工、日常管理和信息化调整；又无同期对照，所以只能报告组合措施之后的变化。|Development of a centralized progress management system，Methods、Results、Discussion
+判案例结论|基层筛查研究能否证明改善循环本身提高筛查率？|不能|本文重点是如何改进干预实施，不能用主试验设计替实施论文建立对改进循环本身的因果归因。|Applying the Plan-Do-Study-Act approach，Methods 与 Results
+判案例结论|等待时间下降能否证明医疗更安全？|证据不足|需要直接的患者安全结果、清晰分母、对照和随访。流程和安全结果应分别报告。|Lean interventions in healthcare；SQUIRE 2.0 说明；急诊系统综述
+判案例结论|安大略急诊项目点的高分位停留时长下降，加入对照后还能这样说吗？|不能直接归因|仅看实施站点，第 2、3 波的第 90 百分位时长下降；双重差分分析中，第 2 波无统计上明确的变化，第 1、3 波相对延长。第 2、3 波的中位数仍有小幅改善，两类指标不能混说。|Evaluation of an Emergency Department Lean Process Improvement Program，Methods、Results

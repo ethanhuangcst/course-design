@@ -1,0 +1,33 @@
+A|新增|Lean Thinking and Practice|https://www.lean.org/lexicon-terms/lean-thinking-and-practice/|开头五原则；Purpose, Process, People|精益五原则是什么？|R|精益企业研究所（LEI）词条；网站隐私政策第 6 节保留版权
+A|新增|Value|https://www.lean.org/lexicon-terms/value/|Value-Creating；Nonvalue-Creating|谁判断价值？返工和排队是否增值？|R|LEI 词条
+A|新增|Muda, Mura, Muri|https://www.lean.org/lexicon-terms/muda-mura-muri/|三项定义；In Conjunction 的卡车例子|浪费、不均衡和过载有什么区别？|R|LEI 词条
+A|新增|7 Wastes|https://www.lean.org/lexicon-terms/seven-wastes/|七项分类；Overproduction|为什么丰田把过量生产视为重要浪费？|R|LEI 词条
+B|新增|Value Stream Mapping|https://www.lean.org/lexicon-terms/value-stream-mapping/|首段；Where to Start；Map Zones|现状图和未来图为什么都画信息流与物料流？|R|LEI 词条
+B|新增|Product Family|https://www.lean.org/lexicon-terms/product-family/|首段及电钻、电机、定子例子|画价值流图时如何选产品族？|R|LEI 词条
+B|新增|Takt Time|https://www.lean.org/lexicon-terms/takt-time/|前两段；净生产时间除以需求|如何从量和工时算节拍？|R|LEI 词条
+B|新增|Cycle Time|https://www.lean.org/lexicon-terms/cycle-time/|Cycle Time-Related Terms Involving Time|周期、加工时间与提前期怎么区分？|R|LEI 词条；跨来源核对英文名的具体口径
+B|新增|Work-in-Process|https://www.lean.org/lexicon-terms/work-in-process/|首段；最低所需在制品|标准在制品一定为零吗？|R|LEI 词条
+C|新增|Continuous Flow|https://www.lean.org/lexicon-terms/continuous-flow/|首段；单件或小而一致的批量|连续流必须绝对单件吗？|R|LEI 词条
+C|新增|Pull Production|https://www.lean.org/lexicon-terms/pull-production/|起始定义；Supermarket、Sequential、Mixed|品种太多时，拉动机制如何选？|R|LEI 词条
+C|新增|Push Production|https://www.lean.org/lexicon-terms/push-production/|首段；预测需求与下游节奏|推动和拉动由什么触发？|R|LEI 词条
+C|新增|Kanban|https://www.lean.org/lexicon-terms/kanban/|The Types；Production 与 Withdrawal|生产看板和取料看板分别授权什么？|R|LEI 词条
+C|新增|Supermarket|https://www.lean.org/lexicon-terms/supermarket/|前两段；定址、库存、取用后补货|上下游如何靠超市补货联动？|R|LEI 词条
+C|新增|First In, First Out (FIFO)|https://www.lean.org/lexicon-terms/first-in-first-out-fifo/|第二、三段；通道满即停上游|什么时候用先进先出通道替代按型号备货？|R|LEI 词条
+C|新增|Pacemaker Process|https://www.lean.org/lexicon-terms/pacemaker-process/|前两段；与瓶颈区分|定节拍工序就是瓶颈吗？|R|LEI 词条
+C|新增|Pitch|https://www.lean.org/lexicon-terms/pitch/|公式段；节拍乘以包装件数|每个容器 10 件时，每隔多久发一次生产指令？|R|LEI 词条
+C|种子|Heijunka|https://www.lean.org/lexicon-terms/heijunka/|按数量均衡和按产品类型均衡的两个例子|如何区分产量均衡与品种均衡？|R|LEI 词条；均衡不是取消需求波动
+D|新增|Overall Equipment Effectiveness|https://www.lean.org/lexicon-terms/overall-equipment-effectiveness/|三因子、示例、六大损失|如何算设备综合效率？|R|LEI 词条；指标只覆盖所测设备
+F|新增|Seeing the Work of a Daily Management System|https://www.lean.org/the-lean-post/articles/seeing-the-work-of-a-daily-management-system/|日常管理要素清单；Obeya 段|一线目视板与跨部门议事空间有什么区别？|R|LEI 实务文章；不是效果对照研究
+D|新增|Standardized Work|https://www.lean.org/lexicon-terms/standardized-work/|三要素；三种标准化作业记录|节拍、作业顺序和标准在制品分别指什么？|R|LEI 词条，不能复制表样
+D|新增|Single Minute Exchange of Die|https://www.lean.org/lexicon-terms/single-minute-exchange-of-die/|内部和外部换型；交换模具时间|换型内部作业和外部作业有什么区别？|R|LEI 词条
+D|新增|Total Productive Maintenance|https://www.lean.org/lexicon-terms/total-productive-maintenance/|三个 Total；设备损失|全面生产维护中的操作员和维修人员各做什么？|R|LEI 词条
+D|新增|Five S|https://www.lean.org/lexicon-terms/five-s/|五个日文词及解释|5S 的五步分别解决什么问题？|R|LEI 词条
+E|新增|Jidoka|https://www.lean.org/lexicon-terms/jidoka/|异常停止和历史织机例子|为什么自动化不等于自働化？|R|LEI 词条
+E|新增|Andon|https://www.lean.org/lexicon-terms/andon/|指示当前状态、异常与求援的段落|安灯只是显示进度的屏幕吗？|R|LEI 词条
+E|新增|Error-Proofing|https://www.lean.org/lexicon-terms/error-proofing/|停机与警告两类例子|报警和阻止错误发生有什么不同？|R|LEI 词条
+E|新增|Five Whys|https://www.lean.org/lexicon-terms/five-whys/|反复追问的设备故障示例|为什么分析根因时不在第一个直接原因停止？|R|LEI 词条
+F|新增|A3 Report|https://www.lean.org/lexicon-terms/a3-report/|首段及问题、分析、对策、计划定位|A3 怎样把问题和对策依据放在同一份报告？|R|LEI 词条，不复制表样
+F|新增|Gemba|https://www.lean.org/lexicon-terms/gemba/|实际工作地点及观察段|为什么要到工作现场看流程？|R|LEI 词条
+F|新增|Plan, Do, Check, Act (PDCA)|https://www.lean.org/lexicon-terms/pdca/|四个阶段的清单|对策验证后如何决定标准化还是再试一次？|R|LEI 词条
+F|新增|Visual Management|https://www.lean.org/lexicon-terms/visual-management/|首段；正常和异常对比|怎么让异常在现场一眼可见？|R|LEI 词条
+F|新增|Leader Standard Work|https://www.lean.org/lexicon-terms/leader-standard-work/|管理者例行检查、应对和辅导|领导者标准作业与工位标准化作业有何不同？|R|LEI 词条

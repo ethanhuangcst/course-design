@@ -1,0 +1,5 @@
+name: lab-reservations
+version: 1.0.0
+description: "实验室设备预约聊天技能，使用模拟台账试运行"
+category: lab-operations
+author: lab-mgmt-agent

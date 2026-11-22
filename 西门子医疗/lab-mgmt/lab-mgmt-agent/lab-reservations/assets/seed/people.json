@@ -1,0 +1,505 @@
+{
+  "schema_version": "1.0",
+  "people": [
+    {
+      "person_id": "LAB-P-001",
+      "name": "陈雨桐",
+      "english_name": "Alice",
+      "department": "实验室运营",
+      "position": "实验室主管",
+      "employee_no": "DEMO-001",
+      "email": "alice@ethanhuang.com",
+      "lab_admin": true
+    },
+    {
+      "person_id": "LAB-P-002",
+      "name": "林子涵",
+      "english_name": "Brian",
+      "department": "实验室运营",
+      "position": "设备管理员",
+      "employee_no": "DEMO-002",
+      "email": "brian@ethanhuang.com",
+      "lab_admin": true
+    },
+    {
+      "person_id": "LAB-P-003",
+      "name": "周子墨",
+      "english_name": "Chloe",
+      "department": "实验室运营",
+      "position": "排程专员",
+      "employee_no": "DEMO-003",
+      "email": "chloe@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-004",
+      "name": "许佳宁",
+      "english_name": "Daniel",
+      "department": "实验室运营",
+      "position": "计量工程师",
+      "employee_no": "DEMO-004",
+      "email": "daniel@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-005",
+      "name": "郑浩然",
+      "english_name": "Emma",
+      "department": "实验室运营",
+      "position": "实验室技术员",
+      "employee_no": "DEMO-005",
+      "email": "emma@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-006",
+      "name": "王晨",
+      "english_name": "Felix",
+      "department": "实验室运营",
+      "position": "实验室主管",
+      "employee_no": "DEMO-006",
+      "email": "felix@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-007",
+      "name": "何思远",
+      "english_name": "Grace",
+      "department": "实验室运营",
+      "position": "设备管理员",
+      "employee_no": "DEMO-007",
+      "email": "grace@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-008",
+      "name": "吴嘉琪",
+      "english_name": "Henry",
+      "department": "实验室运营",
+      "position": "排程专员",
+      "employee_no": "DEMO-008",
+      "email": "henry@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-009",
+      "name": "李泽宇",
+      "english_name": "Iris",
+      "department": "实验室运营",
+      "position": "计量工程师",
+      "employee_no": "DEMO-009",
+      "email": "iris@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-010",
+      "name": "孙悦",
+      "english_name": "Jack",
+      "department": "实验室运营",
+      "position": "实验室技术员",
+      "employee_no": "DEMO-010",
+      "email": "jack@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-011",
+      "name": "刘若楠",
+      "english_name": "Kate",
+      "department": "磁共振研发",
+      "position": "磁共振系统工程师",
+      "employee_no": "DEMO-011",
+      "email": "kate@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-012",
+      "name": "张明轩",
+      "english_name": "Leo",
+      "department": "磁共振研发",
+      "position": "射频工程师",
+      "employee_no": "DEMO-012",
+      "email": "leo@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-013",
+      "name": "黄梓萱",
+      "english_name": "Mia",
+      "department": "磁共振研发",
+      "position": "梯度工程师",
+      "employee_no": "DEMO-013",
+      "email": "mia@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-014",
+      "name": "赵景行",
+      "english_name": "Noah",
+      "department": "磁共振研发",
+      "position": "成像算法工程师",
+      "employee_no": "DEMO-014",
+      "email": "noah@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-015",
+      "name": "胡静怡",
+      "english_name": "Olivia",
+      "department": "磁共振研发",
+      "position": "验证工程师",
+      "employee_no": "DEMO-015",
+      "email": "olivia@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-016",
+      "name": "高宇航",
+      "english_name": "Paul",
+      "department": "磁共振研发",
+      "position": "磁共振系统工程师",
+      "employee_no": "DEMO-016",
+      "email": "paul@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-017",
+      "name": "罗婉清",
+      "english_name": "Quinn",
+      "department": "磁共振研发",
+      "position": "射频工程师",
+      "employee_no": "DEMO-017",
+      "email": "quinn@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-018",
+      "name": "叶明哲",
+      "english_name": "Ryan",
+      "department": "磁共振研发",
+      "position": "梯度工程师",
+      "employee_no": "DEMO-018",
+      "email": "ryan@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-019",
+      "name": "杜文博",
+      "english_name": "Sophia",
+      "department": "磁共振研发",
+      "position": "成像算法工程师",
+      "employee_no": "DEMO-019",
+      "email": "sophia@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-020",
+      "name": "姜欣怡",
+      "english_name": "Theo",
+      "department": "磁共振研发",
+      "position": "验证工程师",
+      "employee_no": "DEMO-020",
+      "email": "theo@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-021",
+      "name": "彭浩轩",
+      "english_name": "Una",
+      "department": "血管造影研发",
+      "position": "系统工程师",
+      "employee_no": "DEMO-021",
+      "email": "una@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-022",
+      "name": "朱安琪",
+      "english_name": "Victor",
+      "department": "血管造影研发",
+      "position": "图像质量工程师",
+      "employee_no": "DEMO-022",
+      "email": "victor@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-023",
+      "name": "梁俊杰",
+      "english_name": "Wendy",
+      "department": "血管造影研发",
+      "position": "机械工程师",
+      "employee_no": "DEMO-023",
+      "email": "wendy@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-024",
+      "name": "唐可昕",
+      "english_name": "Xavier",
+      "department": "血管造影研发",
+      "position": "测试工程师",
+      "employee_no": "DEMO-024",
+      "email": "xavier@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-025",
+      "name": "徐博文",
+      "english_name": "Yvonne",
+      "department": "血管造影研发",
+      "position": "应用工程师",
+      "employee_no": "DEMO-025",
+      "email": "yvonne@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-026",
+      "name": "邓思琪",
+      "english_name": "Zoe",
+      "department": "血管造影研发",
+      "position": "系统工程师",
+      "employee_no": "DEMO-026",
+      "email": "zoe@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-027",
+      "name": "宋逸凡",
+      "english_name": "Aaron",
+      "department": "血管造影研发",
+      "position": "图像质量工程师",
+      "employee_no": "DEMO-027",
+      "email": "aaron@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-028",
+      "name": "方诗涵",
+      "english_name": "Bella",
+      "department": "血管造影研发",
+      "position": "机械工程师",
+      "employee_no": "DEMO-028",
+      "email": "bella@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-029",
+      "name": "袁嘉豪",
+      "english_name": "Caleb",
+      "department": "血管造影研发",
+      "position": "测试工程师",
+      "employee_no": "DEMO-029",
+      "email": "caleb@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-030",
+      "name": "魏欣然",
+      "english_name": "Diana",
+      "department": "血管造影研发",
+      "position": "应用工程师",
+      "employee_no": "DEMO-030",
+      "email": "diana@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-031",
+      "name": "马嘉宁",
+      "english_name": "Ethan",
+      "department": "医疗电子研发",
+      "position": "硬件工程师",
+      "employee_no": "DEMO-031",
+      "email": "ethan@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-032",
+      "name": "钟明宇",
+      "english_name": "Fiona",
+      "department": "医疗电子研发",
+      "position": "嵌入式工程师",
+      "employee_no": "DEMO-032",
+      "email": "fiona@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-033",
+      "name": "谢雨菲",
+      "english_name": "Gavin",
+      "department": "医疗电子研发",
+      "position": "电源工程师",
+      "employee_no": "DEMO-033",
+      "email": "gavin@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-034",
+      "name": "沈天佑",
+      "english_name": "Hannah",
+      "department": "医疗电子研发",
+      "position": "电路测试工程师",
+      "employee_no": "DEMO-034",
+      "email": "hannah@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-035",
+      "name": "蔡卓然",
+      "english_name": "Ian",
+      "department": "医疗电子研发",
+      "position": "热设计工程师",
+      "employee_no": "DEMO-035",
+      "email": "ian@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-036",
+      "name": "邹若曦",
+      "english_name": "Julia",
+      "department": "医疗电子研发",
+      "position": "硬件工程师",
+      "employee_no": "DEMO-036",
+      "email": "julia@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-037",
+      "name": "苏明皓",
+      "english_name": "Kevin",
+      "department": "医疗电子研发",
+      "position": "嵌入式工程师",
+      "employee_no": "DEMO-037",
+      "email": "kevin@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-038",
+      "name": "秦思妤",
+      "english_name": "Lucy",
+      "department": "医疗电子研发",
+      "position": "电源工程师",
+      "employee_no": "DEMO-038",
+      "email": "lucy@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-039",
+      "name": "龚子轩",
+      "english_name": "Mason",
+      "department": "医疗电子研发",
+      "position": "电路测试工程师",
+      "employee_no": "DEMO-039",
+      "email": "mason@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-040",
+      "name": "程雅雯",
+      "english_name": "Nina",
+      "department": "医疗电子研发",
+      "position": "热设计工程师",
+      "employee_no": "DEMO-040",
+      "email": "nina@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-041",
+      "name": "韩承宇",
+      "english_name": "Owen",
+      "department": "质量与可靠性",
+      "position": "质量工程师",
+      "employee_no": "DEMO-041",
+      "email": "owen@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-042",
+      "name": "卢诗妍",
+      "english_name": "Penny",
+      "department": "质量与可靠性",
+      "position": "可靠性工程师",
+      "employee_no": "DEMO-042",
+      "email": "penny@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-043",
+      "name": "冯瑞阳",
+      "english_name": "Ruby",
+      "department": "质量与可靠性",
+      "position": "安规工程师",
+      "employee_no": "DEMO-043",
+      "email": "ruby@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-044",
+      "name": "潘晨星",
+      "english_name": "Simon",
+      "department": "质量与可靠性",
+      "position": "电磁兼容工程师",
+      "employee_no": "DEMO-044",
+      "email": "simon@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-045",
+      "name": "曾沐晴",
+      "english_name": "Tina",
+      "department": "质量与可靠性",
+      "position": "环境测试工程师",
+      "employee_no": "DEMO-045",
+      "email": "tina@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-046",
+      "name": "田博远",
+      "english_name": "Vincent",
+      "department": "质量与可靠性",
+      "position": "质量工程师",
+      "employee_no": "DEMO-046",
+      "email": "vincent@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-047",
+      "name": "蒋一诺",
+      "english_name": "William",
+      "department": "质量与可靠性",
+      "position": "可靠性工程师",
+      "employee_no": "DEMO-047",
+      "email": "william@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-048",
+      "name": "董子谦",
+      "english_name": "Yara",
+      "department": "质量与可靠性",
+      "position": "安规工程师",
+      "employee_no": "DEMO-048",
+      "email": "yara@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-049",
+      "name": "白雨晴",
+      "english_name": "Adrian",
+      "department": "质量与可靠性",
+      "position": "电磁兼容工程师",
+      "employee_no": "DEMO-049",
+      "email": "adrian@ethanhuang.com",
+      "lab_admin": false
+    },
+    {
+      "person_id": "LAB-P-050",
+      "name": "王晨",
+      "english_name": "Clara",
+      "department": "质量与可靠性",
+      "position": "环境测试工程师",
+      "employee_no": "DEMO-050",
+      "email": "clara@ethanhuang.com",
+      "lab_admin": false
+    }
+  ]
+}
